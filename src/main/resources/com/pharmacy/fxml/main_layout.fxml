@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.pharmacy.controller.MainLayoutController">
+
+    <left>
+        <VBox spacing="8" prefWidth="240" styleClass="sidebar">
+            <VBox spacing="2" style="-fx-padding: 0 8 18 8;">
+                <Label text="Smart Pharmacy" styleClass="sidebar-brand"/>
+                <Label text="Management System" styleClass="sidebar-subtitle"/>
+            </VBox>
+
+            <VBox spacing="6">
+                <Button fx:id="posBtn"
+                        text="POS &amp; Billing"
+                        maxWidth="Infinity"
+                        onAction="#showPos"
+                        styleClass="nav-btn"/>
+
+                <Button fx:id="inventoryBtn"
+                        text="Medicines &amp; Inventory"
+                        maxWidth="Infinity"
+                        onAction="#showInventory"
+                        styleClass="nav-btn"/>
+
+                <Button fx:id="suppliersBtn"
+                        text="Suppliers &amp; Purchases"
+                        maxWidth="Infinity"
+                        onAction="#showSuppliers"
+                        styleClass="nav-btn"/>
+
+                <Button fx:id="reportsBtn"
+                        text="Reports"
+                        maxWidth="Infinity"
+                        onAction="#showReports"
+                        styleClass="nav-btn"/>
+
+                <Button fx:id="usersBtn"
+                        text="Users"
+                        maxWidth="Infinity"
+                        onAction="#showUsers"
+                        styleClass="nav-btn"/>
+            </VBox>
+
+            <Region VBox.vgrow="ALWAYS"/>
+
+            <VBox spacing="10" styleClass="sidebar-footer">
+                <VBox spacing="4">
+                    <Label fx:id="userNameLabel" styleClass="user-name-label"/>
+                    <Label fx:id="userRoleLabel" styleClass="role-badge"/>
+                </VBox>
+
+                <Button text="Logout"
+                        maxWidth="Infinity"
+                        onAction="#handleLogout"
+                        styleClass="btn-danger"/>
+            </VBox>
+        </VBox>
+    </left>
+
+    <center>
+        <StackPane fx:id="contentArea" styleClass="content-area"/>
+    </center>
+</BorderPane>

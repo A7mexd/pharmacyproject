@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.pharmacy.controller.ReportsController"
+      spacing="16">
+
+    <VBox spacing="6" styleClass="card">
+        <Label text="Reports &amp; Analytics" styleClass="page-title"/>
+        <Label text="Reports module placeholder (Role 4)." styleClass="page-subtitle"/>
+    </VBox>
+</VBox>
